@@ -1,8 +1,17 @@
-# Python-Photo-Gallery
-ASCII art photo gallery created while following [FreeCodeCamp's python course](https://www.freecodecamp.org/learn/python-programming-fundamentals/)
+# python-photo-gallery
+
+ASCII art photo gallery for the terminal, created while following [FreeCodeCamp's Python course](https://www.freecodecamp.org/learn/python-programming-fundamentals/).
 
 ## What I learned
-This first project has been a good refresher of the basics and I'm excited to continue with this course
+
+This first project was a good refresher on variables, repeating strings with `*`, and printing multiple values with commas. I'm excited to continue with the course.
+
+## Run
+
+```bash
+python3 display_gallery.py
+```
 
 ## Output
-<img width="326" height="494" alt="output" src="https://github.com/user-attachments/assets/5dd58b76-3b05-4172-909a-7433a47c9d88" />
+
+![ASCII art photo gallery output](output.png)
